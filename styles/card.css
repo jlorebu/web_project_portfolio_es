@@ -42,13 +42,21 @@ h3{
   display: flex;
   flex-direction: column;
 }
-.card__content-skill-logos{
+.card__content-skill-logos {
   position: absolute;
-  top: 330px;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  gap: 10px;
+  z-index: 2;
+}
+/*.card__content-skill-logos{
+  position: absolute;
+  top: 319px;
   margin-left: 12px;
   display: flex;
   gap: 10px;
-}
+}*/
 .card__skill-logo{
   height: 40px;
   width: 40px;
@@ -97,7 +105,10 @@ h3{
   opacity: 0.5;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1023px) {
+
+}
+@media screen and (max-width: 767px) {
   .card{
     margin-top: 30px;
   }
@@ -112,6 +123,10 @@ h3{
     padding-top: 0;
     padding-bottom: 30px;
   }
+}
+
+@media screen and (max-width: 375px) {
+
 }
 
 @media screen and (max-width: 320px) {
