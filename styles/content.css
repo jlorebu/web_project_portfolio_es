@@ -51,6 +51,14 @@ h2{
 }
 
 
+@media screen and (max-width: 400px) {
+  .content {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+
 @media screen and (max-width: 320px) {
   .content{
     margin-left: 20px;
@@ -61,6 +69,8 @@ h2{
   h2{
     font-size: 1.75rem;
     margin: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
   }
 
   .content__link-image{
@@ -68,16 +78,21 @@ h2{
     width: 30px;
   }
 
-  .content__list-links{
+  .content__list-links {
     margin-top: 30px;
     margin-bottom: 59.8px;
-    flex-wrap: wrap;
-    gap: 53px;
-    justify-content: flex-start;
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    justify-content: space-between;
+    row-gap: 30px;
+  }
+  
+  .content__list-item {
+    width: auto;
+    margin: 0;
   }
 
   .content__cards-container{
     gap: 10px;
   }
-
 }
