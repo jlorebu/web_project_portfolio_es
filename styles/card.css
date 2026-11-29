@@ -3,6 +3,7 @@
   display: flex;
   flex-direction: column;
 }
+
 h3{
   font-weight: 700;
   font-size: 1.5rem;
@@ -11,9 +12,11 @@ h3{
   margin: 0;
   margin-left: 30px;
 }
+
 .card__image-container {
   position: relative;
 }
+
 .card__image{
   display: block;
   width: 100%;
@@ -21,6 +24,7 @@ h3{
   object-fit: cover;
   margin-top: 50px;
 }
+
 .card__image-overlay {
   position: absolute;
   top: 0;
@@ -34,6 +38,7 @@ h3{
   );
   z-index: 1;
 }
+
 .card__info{
   background-color: #1C1C1C;
   width: 100%;
@@ -42,6 +47,7 @@ h3{
   display: flex;
   flex-direction: column;
 }
+
 .card__content-skill-logos {
   position: absolute;
   bottom: 12px;
@@ -50,18 +56,13 @@ h3{
   gap: 10px;
   z-index: 2;
 }
-/*.card__content-skill-logos{
-  position: absolute;
-  top: 319px;
-  margin-left: 12px;
-  display: flex;
-  gap: 10px;
-}*/
+
 .card__skill-logo{
   height: 40px;
   width: 40px;
   z-index: 1;
 }
+
 .card__text{
   display: flex;
   flex-direction: column;
@@ -73,6 +74,7 @@ h3{
   margin-left: 30px;
   margin-right: 30px;
 }
+
 .card__links{
   display: flex;
   justify-content: flex-start;
@@ -81,19 +83,23 @@ h3{
   margin-top: auto;
   padding: 31px 0 30px;
 }
+
 .card__links-list{
   text-decoration: none;
   display: flex;
   text-align: center;
 }
+
 .card__image-links{
   height: 20px;
   width: 20px;
   margin-right: 10px;
 }
+
 .card__link-demo{
   color: #6D6DFF;
 }
+
 .card__link-github{
   color: #FFFFFF99;
 }
@@ -101,38 +107,38 @@ h3{
 .card__links-list{
   transition: opacity 0.3s ease;
 }
+
 .card__links-list:hover {
   opacity: 0.5;
 }
 
-@media screen and (max-width: 1023px) {
 
-}
 @media screen and (max-width: 767px) {
   .card{
     margin-top: 30px;
   }
+
   .card__image{
     margin: 0;
     padding: 0;
   }
+
   .card__text{
     margin-bottom: 20px;
   }
+
   .card__links{
     padding-top: 0;
     padding-bottom: 30px;
   }
 }
 
-@media screen and (max-width: 375px) {
-
-}
 
 @media screen and (max-width: 320px) {
   .card{
     margin: 0;
   }
+
   h3{
   font-size: 1.25rem;
   margin-top: 20px;
@@ -140,15 +146,18 @@ h3{
   padding: 0;
   line-height: 1.5;
   }
+
   .card__text{
     font-size: 1rem;
     letter-spacing: 0.4px;
     line-height: 1.4;
   }
- .card__links{
+
+  .card__links{
   margin-right: 25px;
   margin-left: 20px;
   }
+
   .card__content-skill-logos{
   position: absolute;
   top: 130px;
@@ -156,6 +165,7 @@ h3{
   display: flex;
   gap: 5px;
   }
+
   .card__skill-logo{
   height: 20px;
   width: 20px;

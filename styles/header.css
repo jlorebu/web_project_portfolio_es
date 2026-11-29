@@ -4,44 +4,51 @@
   height: 300px;
   top: 290px;
   right: 260px;
-  background: radial-gradient(
-    circle,
-    #6D6DFF 0%,
-    transparent 100%
-  );
+  background: radial-gradient(circle, #6d6dff 0%, transparent 100%);
   filter: blur(100px);
   z-index: -1;
 }
-.header__container{
+
+.header__container {
   display: flex;
-  flex-direction:row-reverse;
+  flex-direction: row-reverse;
   padding-top: 40px;
   padding-left: 120px;
   padding-right: 120px;
 }
-.header__img{
+
+.header__img {
   width: 387px;
   height: 500px;
+  flex-shrink: 0;
 }
-.header__title{
+
+.header__text-container {
+  min-width: 0;
+  flex: 1;
+}
+
+.header__title {
   font-family: "Archivo Black", Impact, sans-serif;
   font-weight: 400;
   font-size: 4.5rem;
   display: flex;
   flex-direction: column;
-  color: #FFFFFF;
+  color: #ffffff;
   margin-top: 49px;
   margin-bottom: 15px;
 }
-.header__subtitle{
-  color: #FFFFFF80;
+
+.header__subtitle {
+  color: #ffffff80;
   font-weight: 100;
   font-size: 1.125em;
   letter-spacing: 1px;
   margin: 0;
 }
-.header__text{
-  color: #FFFFFF;
+
+.header__text {
+  color: #ffffff;
   font-weight: 100;
   font-size: 1.125em;
   padding-right: 20px;
@@ -49,98 +56,140 @@
   line-height: 1.5;
   margin-top: 30px;
 }
-.header__list{
+
+.header__list {
   list-style: none;
   padding: 0;
   display: flex;
   gap: 30px;
   margin-top: 30px;
 }
-.header__link-list{
+
+.header__link-list {
   text-decoration: none;
   font-family: "Open Sans";
   font-weight: 600;
-  color: #FFFFFF;
+  color: #ffffff;
   padding-bottom: 5px;
-  background-image: linear-gradient(
-    to right,
-    #4C1A97,
-    #6D6DFF
-  );
+  background-image: linear-gradient(to right, #4c1a97, #6d6dff);
   background-repeat: no-repeat;
   background-position: bottom;
   background-size: 100% 4px;
 }
-.header__link-list{
+
+.header__link-list {
   transition: opacity 0.3s ease;
 }
-.header__link-list:hover{
+
+.header__link-list:hover {
   opacity: 0.5;
 }
 
+
+@media screen and (max-width: 1024px) {
+  .header__container {
+    padding-left: 120px;
+    padding-right: 120px;
+    gap: 20px;
+  }
+
+  .header__img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+
 @media screen and (max-width: 768px) {
-  .header__container{
+  .header__container {
     padding-left: 40px;
-    padding-right: 40px;
+    padding-right: 38px;
   }
-  .header__img{
-    width: 216px;
+}
+
+
+@media screen and (max-width: 767px) {
+  .header__container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header__light {
+  top: 90px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+}
+
+  .header__img {
+    width: 100%;
+    max-width: 280px;
     height: 280px;
+    object-fit: cover;
   }
-  .header__text-container{
-    padding: 0;
+
+  .header__text-container {
+    width: 100%;
   }
-  .header__title{
-    margin-top: 0;
-    font-size: 3.625rem
+
+  .header__title {
+    font-size: 3rem;
+    max-width: 100%;
+    overflow-wrap: break-word;
   }
- .header__subtitle-span{
+
+  .header__subtitle-span {
     display: block;
   }
-  .header__subtitle-separator{
+
+  .header__subtitle-separator {
     display: none;
   }
+
   .header__light {
-    position: absolute;
     top: 90px;
     right: 40px;
   }
 }
 
+
 @media screen and (max-width: 320px) {
-  .header__container{
+  .header__container {
     margin: 20px;
     padding: 0;
-    display: flex;
-    flex-direction: column;
   }
-  .header__img{
+
+  .header__img {
     width: 100%;
     max-height: 280px;
-    object-fit: cover
   }
-  .header__title{
+
+  .header__title {
     font-size: 2.25rem;
     margin-top: 30px;
     margin-bottom: 10px;
   }
-  .header__subtitle{
+
+  .header__subtitle {
     font-size: 1rem;
     margin-bottom: 20px;
   }
-  .header__text{
+
+  .header__text {
     font-size: 1rem;
     letter-spacing: 0.4px;
     line-height: 1.4;
     margin: 0;
     padding: 0;
   }
-  .header__list{
+
+  .header__list {
     flex-direction: column;
     margin-top: 30px;
   }
+
   .header__light {
-    position: absolute;
     top: 40px;
     right: 10px;
   }
